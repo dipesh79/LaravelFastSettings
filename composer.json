@@ -1,0 +1,41 @@
+{
+    "name": "dipesh79/laravel-fast-settings",
+    "description": "A lightweight, fast, file-based settings storage for Laravel applications.",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Dipesh79\\LaravelFastSettings\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Dipesh79",
+            "email": "dipeshkhanal79@gmail.com",
+            "homepage": "https://www.khanaldipesh.com.np",
+            "role": "Maintainer"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {},
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Dipesh79\\LaravelFastSettings\\Providers\\LaravelFastSettingsServiceProvider"
+            ]
+        }
+    },
+    "keywords": [
+        "laravel",
+        "settings",
+        "fast",
+        "file-based",
+        "configuration",
+        "cache"
+    ],
+    "homepage": "https://github.com/dipesh79/laravel-fast-settings",
+    "support": {
+        "issues": "https://github.com/dipesh79/laravel-fast-settings/issues",
+        "source": "https://github.com/dipesh79/laravel-fast-settings"
+    }
+}
